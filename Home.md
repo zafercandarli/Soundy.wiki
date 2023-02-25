@@ -11,6 +11,8 @@
 
 * `/setapi` (Sets your OpenAI API key, this step is mandatory in order for you to use the bot.) 
 * `/setchannel` (Sets a channel for the AI to respond in. First in the scope option, choose the type of channel, then in the channel option, choose the channel that you want the bot to respond in.)
+* `/setwelcome` (Sets a custom welcome message. You have to add a welcome channel with /setchannel first for this to work.)
+* `/setleave` (Sets a custom member leave message. You have to add a welcome channel with /setchannel first for this to work.)
 
 ### For now, the only 3 characteristics Soundy has to offer are:
 1. The Wise Soundy : This version of Soundy is one that is wise in different aspects such as physics, chess, mathematics, etc. It is useful if you want to gather relatively average but detailed information about something. 🤓 
@@ -19,6 +21,6 @@
 
 ### **Here are some events you could modify as you wish:**
 
-* Member Join : By default, if a member joins the bot will send a message saying "Hello (username), you are **NOT** welcome to (servername)!" in the welcome channel (you need to set the welcome channel via. `/setchannel`). You can customize that welcome message whenever you want.
+* Member Join : By default, if a member joins the bot will send a message saying "Hello (username), you are **NOT** welcome to (servername)!" in the welcome channel (you need to set the welcome channel via. `/setchannel`). You can customize that welcome message whenever you want with /setwelcome.
 
-* Member Leave : By default, if a member joins the bot will send a message saying "Goodbye (username), you were **not** wanted here in the first place!" in the welcome channel (you need to set the welcome channel via. `/setchannel`). You can customize that member leave message whenever you want.
+* Member Leave : By default, if a member joins the bot will send a message saying "Goodbye (username), you were **not** wanted here in the first place!" in the welcome channel (you need to set the welcome channel via. `/setchannel`). You can customize that member leave message whenever you want with /setleave.
