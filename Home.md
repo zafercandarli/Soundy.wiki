@@ -1,11 +1,11 @@
 ### **Welcome to the Soundy wiki!**
 
 
-# **Here are the few quirky commands Soundy has to offer:**
+# **Here are the few basic commands Soundy has to offer:**
 
 * /ping (Responds with pong and you ping in ms.)
-*  /hello (The bot says hello to the person who used the command.)
-*  /help (Sends a help embed with commands, etc.)
+* /hello (The bot says hello to the person who used the command.)
+* /help (Sends a help embed with commands, etc.)
 
 # **Now here are the important ones:**
 
