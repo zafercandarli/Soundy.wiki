@@ -21,6 +21,6 @@
 
 ### **Here are some events you could modify as you wish:**
 
-* Member Join : By default, if a member joins the bot will send a message saying "Hello (username), you are **NOT** welcome to (servername)!" in the welcome channel (you need to set the welcome channel via. `/setchannel`). You can customize that welcome message whenever you want with /setwelcome.
+* Member Join : By default, if a member joins the bot will send a message saying "Hello (username), you are **NOT** welcome to (servername)!" in the welcome channel (you need to set the welcome channel via. `/setchannel`). You can customize that welcome message whenever you want with `/setwelcome`.
 
-* Member Leave : By default, if a member joins the bot will send a message saying "Goodbye (username), you were **not** wanted here in the first place!" in the welcome channel (you need to set the welcome channel via. `/setchannel`). You can customize that member leave message whenever you want with /setleave.
+* Member Leave : By default, if a member joins the bot will send a message saying "Goodbye (username), you were **not** wanted here in the first place!" in the welcome channel (you need to set the welcome channel via. `/setchannel`). You can customize that member leave message whenever you want with `/setleave`.
