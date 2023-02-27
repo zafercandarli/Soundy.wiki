@@ -14,10 +14,11 @@
 * `/setwelcome` (Sets a custom welcome message. You have to add a welcome channel with /setchannel first for this to work.)
 * `/setleave` (Sets a custom member leave message. You have to add a welcome channel with /setchannel first for this to work.)
 
-### For now, the only 3 characteristics Soundy has to offer are:
+### For now, the only 4 characteristics Soundy has to offer are:
 1. The Wise Soundy : This version of Soundy is one that is wise in different aspects such as physics, chess, mathematics, etc. It is useful if you want to gather relatively average but detailed information about something. 🤓 
 2. The Musician Soundy : This version of Soundy is one that knows a lot about music, it talks like a classic 90s rapper. It is useful if you want to ask questions or talk about music. 🎵 
 3. The Victim Soundy : This version of Soundy is one that you can bully and it will take it like a champ. You can say anything to it, but it will never fight back. It is useful if you had a long stressful day and want to discharge all of it. 🥊 
+4. The Cowboy Soundy : This version of Soundy is one that talks like an 18th century cowboy, it is a bit philosophic from times to times. 🤠
 
 ### **Here are some events you could modify as you wish:**
 
