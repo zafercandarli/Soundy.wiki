@@ -1,5 +1,6 @@
 # **Welcome to the Soundy wiki!** 👋 
 
+You can add Soundy to your server by clicking [here](https://discord.com/api/oauth2/authorize?client_id=1072798110671175690&permissions=1627758526455&scope=bot). 🙂
 
 ### **Here are the few basic commands Soundy has to offer:**
 
