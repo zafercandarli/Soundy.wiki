@@ -8,12 +8,21 @@ You can add Soundy to your server by clicking [here](https://discord.com/api/oau
 * `/hello` (The bot says hello to the person who used the command.) 👋 
 * `/help` (Sends a help embed with commands, etc.) 🆘 
 
-### **Now here are the important ones:**
+### **Now here are the important commands:**
 
 * `/setapi` (Sets your OpenAI API key, this step is mandatory in order for you to use the bot.) 
 * `/setchannel` (Sets a channel for the AI to respond in. First in the scope option, choose the type of channel, then in the channel option, choose the channel that you want the bot to respond in.)
 * `/setwelcome` (Sets a custom welcome message. You have to add a welcome channel with /setchannel first for this to work.)
 * `/setleave` (Sets a custom member leave message. You have to add a welcome channel with /setchannel first for this to work.)
+* `/setmodel` (Lets you choose a model between ChatGPT 3.5 Turbo and Davinci-003.)
+
+### **Moderation Commands**
+* `/ban` (Bans a user from the server.)
+* `/unban` (Unbans a user from the server.)
+* `/mute` (Mutes a user from talking.)
+* `/unmute` (Unmtes a user from talking.)
+* `/timeout` (Times a user out.)
+* `/kick` (Kicks a user out of the server.)
 
 ### For now, the only 4 characteristics Soundy has to offer are:
 1. The Wise Soundy : This version of Soundy is one that is wise in different aspects such as physics, chess, mathematics, etc. It is useful if you want to gather relatively average but detailed information about something. 🤓 
